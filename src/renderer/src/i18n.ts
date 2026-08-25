@@ -6,6 +6,7 @@ import LanguageDetector from "i18next-browser-languagedetector";
 // Import translation resources
 import enTranslation from "./locales/en/translation.json";
 import zhTranslation from "./locales/zh/translation.json";
+import viTranslation from "./locales/vi/translation.json";
 
 // Configure i18next instance
 i18n
@@ -16,7 +17,7 @@ i18n
   // Initialize i18next
   .init({
     // Default language when detection fails
-    fallbackLng: "en",
+    fallbackLng: "vi",
     // Debug mode for development
     debug: process.env.NODE_ENV === "development",
     // Namespaces configuration
@@ -30,11 +31,14 @@ i18n
       zh: {
         translation: zhTranslation,
       },
+      vi: {
+        translation: viTranslation,
+      },
     },
     // Language detection options
     detection: {
       // Order and from where user language should be detected
-      order: ["localStorage", "navigator"],
+      order: ["localStorage"],
       // Cache user language detection
       caches: ["localStorage"],
       // HTML attribute with which to set language

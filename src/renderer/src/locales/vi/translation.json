@@ -1,0 +1,139 @@
+{
+  "common": {
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "settings": "Cài đặt",
+    "close": "Đóng",
+    "accept": "Đồng ý"
+  },
+  "settings": {
+    "tabs": {
+      "general": "Chung",
+      "live2d": "Live2D",
+      "asr": "Nhận diện giọng nói",
+      "tts": "Chuyển văn bản thành giọng nói",
+      "agent": "Trợ lý",
+      "about": "Giới thiệu"
+    },
+    "general": {
+      "language": "Ngôn ngữ",
+      "useCameraBackground": "Dùng camera làm nền",
+      "showSubtitle": "Hiện phụ đề",
+      "backgroundImage": "Hình nền",
+      "customBgUrlPlaceholder": "Nhập URL hình ảnh",
+      "customBgUrl": "Hoặc nhập URL hình nền tùy chỉnh",
+      "characterPreset": "Nhân vật",
+      "wsUrl": "URL WebSocket",
+      "baseUrl": "URL cơ sở",
+      "imageCompressionQuality": "Chất lượng nén ảnh",
+      "imageCompressionQualityPlaceholder": "Nhập chất lượng nén (0-100)",
+      "imageCompressionQualityHelp": "Chất lượng nén JPEG (0.1-1.0). Mặc định 0.8 để giảm dung lượng khi gửi ảnh cho AI, vì ảnh không được nén khi truyền qua API nên có thể có dung lượng lớn.",
+      "imageMaxWidth": "Chiều rộng ảnh tối đa",
+      "imageMaxWidthPlaceholder": "Nhập chiều rộng tối đa (pixel)",
+      "imageMaxWidthHelp": "Chiều rộng tối đa khi thay đổi kích thước ảnh. Ảnh vượt quá sẽ được thu nhỏ theo tỷ lệ. Đặt 0 để không giới hạn. Tính năng này tồn tại vì một số model AI có thể giới hạn khi xử lý ảnh quá lớn. Tuy nhiên hầu hết model AI có thể tự xử lý ảnh, nên mặc định là 0 (không giới hạn) để giữ ảnh gốc."
+    },
+    "live2d": {
+      "pointerInteractive": "Tương tác con trỏ",
+      "scrollToResize": "Cho phép cuộn để thay đổi kích thước"
+    },
+    "asr": {
+      "autoStopMic": "Tự tắt mic khi AI bắt đầu nói",
+      "autoStopMicDesc": "Tự động tắt mic khi AI bắt đầu nói để tránh dội âm",
+      "autoStartMicOnConvEnd": "Tự bật mic khi kết thúc hội thoại",
+      "autoStartMicOnConvEndDesc": "Tự động bật lại mic khi AI nói xong để trò chuyện liền mạch",
+      "autoStartMicOn": "Tự bật mic khi AI bị ngắt lời",
+      "autoStartMicOnDesc": "Tự động bật lại mic khi bạn ngắt lời AI để tương tác liên tục",
+      "positiveSpeechThreshold": "Ngưỡng xác suất có giọng nói",
+      "positiveSpeechThresholdDesc": "Mức độ tin cậy tối thiểu (1-100) để nhận diện có giọng nói. Giá trị cao hơn giảm nhận diện sai",
+      "negativeSpeechThreshold": "Ngưỡng không có giọng nói",
+      "negativeSpeechThresholdDesc": "Mức độ tin cậy (0-100) dưới ngưỡng này thì dừng nhận diện giọng nói. Giá trị thấp hơn làm việc nhận diện kém nhạy hơn",
+      "redemptionFrames": "Số khung xác nhận",
+      "redemptionFramesDesc": "Số khung liên tiếp (1-100) cần để xác nhận có giọng nói. Giá trị cao hơn giảm nhiễu"
+    },
+    "agent": {
+      "allowProactiveSpeak": "Cho phép AI chủ động nói",
+      "idleSecondsToSpeak": "Số giây rảnh trước khi AI tự nói",
+      "allowButtonTrigger": "Cho phép AI nói qua nút giơ tay"
+    },
+    "about": {
+      "title": "Open LLM VTuber Frontend",
+      "version": "Phiên bản",
+      "projectLinks": "Liên kết dự án",
+      "github": "GitHub",
+      "documentation": "Tài liệu",
+      "license": "Giấy phép",
+      "copyright": "Bản quyền",
+      "viewLicense": "Xem giấy phép"
+    }
+  },
+  "footer": {
+    "typeYourMessage": "Nhập tin nhắn...",
+    "cameraControl": "Nhấn để bật camera",
+    "cameraStopping": "Nhấn để tắt camera",
+    "screenControl": "Nhấn để chia sẻ màn hình",
+    "screenStopping": "Nhấn để dừng chia sẻ màn hình"
+  },
+  "sidebar": {
+    "camera": "Camera",
+    "screen": "Màn hình",
+    "browser": "Trình duyệt",
+    "live": "Trực tiếp",
+    "noMessages": "Chưa có tin nhắn nào. Bắt đầu trò chuyện!",
+    "noBrowserSession": "Không có phiên trình duyệt nào đang hoạt động",
+    "browserSession": "Phiên trình duyệt"
+  },
+  "group": {
+    "management": "Quản lý nhóm",
+    "yourUuid": "UUID của bạn",
+    "inviteMember": "Mời thành viên",
+    "enterMemberUuid": "Nhập UUID thành viên",
+    "invite": "Mời",
+    "members": "Thành viên",
+    "you": "Bạn",
+    "leaveGroup": "Rời nhóm",
+    "removeMember": "Xóa thành viên",
+    "leave": "Rời"
+  },
+  "history": {
+    "chatHistoryList": "Lịch sử trò chuyện",
+    "noMessages": "Không có tin nhắn"
+  },
+  "notification": {
+    "characterLoaded": "Đã tải nhân vật mới",
+    "characterSwitched": "Đã đổi nhân vật",
+    "historyLoaded": "Đã tải lịch sử",
+    "newConversation": "Đã bắt đầu cuộc trò chuyện mới",
+    "newChatHistory": "Đã tạo lịch sử trò chuyện mới",
+    "historyDeleteSuccess": "Xóa lịch sử thành công",
+    "historyDeleteFail": "Xóa lịch sử thất bại"
+  },
+  "error": {
+    "cameraApiNotSupported": "Thiết bị này không hỗ trợ API camera",
+    "noCameraFound": "Không tìm thấy camera trên thiết bị này",
+    "failedStartCamera": "Không bật được camera",
+    "failedStartBackgroundCamera": "Không bật được camera nền",
+    "failedStartScreenCapture": "Không chia sẻ được màn hình",
+    "failedStartVAD": "Không khởi động được nhận diện giọng nói (VAD)",
+    "llmCantHear": "AI không nghe thấy bạn.",
+    "audioPlayback": "Lỗi phát âm thanh",
+    "enterValidUuid": "Vui lòng nhập UUID hợp lệ",
+    "cannotDeleteCurrentHistory": "Không thể xóa lịch sử trò chuyện hiện tại",
+    "failedCapture": "Không chụp được khung hình {{source}}",
+    "failedParseWebSocket": "Không phân tích được tin nhắn WebSocket",
+    "websocketNotOpen": "WebSocket chưa mở.",
+    "vadMisfire": "Phát hiện có giọng nói nhưng quá ngắn. Hãy nói to/lâu hơn, hoặc điều chỉnh cài đặt (giảm ngưỡng giọng nói, giảm ngưỡng âm, giảm số khung xác nhận)."
+  },
+  "aiState": {
+    "idle": "chờ",
+    "thinking-speaking": "đang suy nghĩ/nói",
+    "interrupted": "bị ngắt lời",
+    "loading": "đang tải",
+    "listening": "đang nghe",
+    "waiting": "đang chờ"
+  },
+  "wsStatus": {
+    "connected": "Đã kết nối",
+    "connecting": "Đang kết nối",
+    "clickToReconnect": "Nhấn để kết nối lại"
+  }
+}
